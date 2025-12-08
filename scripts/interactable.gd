@@ -1,9 +1,17 @@
 extends Sprite2D
 class_name Interactable
 
+#This is the class of items in the overworld, not yet picked up, if they are 
+#pickupable. 
+
+#There will be things that are both interactable an inventory items
+#How should we handle that?
+
 signal on_clicked(which)
 
-var interactable_items = Array[Item]
+@export var interactions: Dictionary[Item, String]
+
+
 
 func _input(event):
 	if event is InputEventMouseButton:
@@ -13,7 +21,7 @@ func _input(event):
 
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:
-	pass # Replace with function body.
+	add_to_group("Interactables")
 	
 
 # Called every frame. 'delta' is the elapsed time since the previous frame.

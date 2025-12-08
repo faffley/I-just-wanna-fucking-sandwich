@@ -10,29 +10,22 @@
 script = ExtResource("1_pq8q7")
 
 [node name="ColorRect" type="ColorRect" parent="ItemManager"]
-offset_right = 404.0
-offset_bottom = 53.0
+offset_right = 640.0
+offset_bottom = 64.0
 
 [node name="Inventory" type="HBoxContainer" parent="ItemManager/ColorRect"]
-layout_mode = 1
-anchors_preset = 15
-anchor_right = 1.0
-anchor_bottom = 1.0
-grow_horizontal = 2
-grow_vertical = 2
+layout_mode = 0
+offset_right = 200.0
+offset_bottom = 64.0
 
 [node name="Slot" parent="ItemManager/ColorRect/Inventory" instance=ExtResource("2_jnlp7")]
-layout_mode = 2
-
-[node name="Slot2" parent="ItemManager/ColorRect/Inventory" instance=ExtResource("2_jnlp7")]
-layout_mode = 2
-
-[node name="Slot3" parent="ItemManager/ColorRect/Inventory" instance=ExtResource("2_jnlp7")]
+visible = false
 layout_mode = 2
 
 [node name="SelectedItem" type="Sprite2D" parent="ItemManager"]
 visible = false
 script = ExtResource("3_lrqlo")
 
+[node name="Interactables" type="Node" parent="."]
+
 [connection signal="slot_selected" from="ItemManager/ColorRect/Inventory/Slot" to="ItemManager/SelectedItem" method="_on_slot_selected"]
-[connection signal="slot_selected" from="ItemManager/ColorRect/Inventory/Slot" to="ItemManager/SelectedItem" method="_on_slot_slot_selected"]

@@ -1,4 +1,4 @@
-extends Node
+extends Node2D
 class_name InventoryItem
 
 @export var item: Item = null
