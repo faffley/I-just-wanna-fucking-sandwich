@@ -1,0 +1,231 @@
+{
+  "main": {
+    "id": "151b96476beda268",
+    "type": "split",
+    "children": [
+      {
+        "id": "02c28c011b9a126b",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "a0ac11e5e5f3782b",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Lore/Types of sandwiches--Endings.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Types of sandwiches--Endings"
+            }
+          },
+          {
+            "id": "fa80216b820bf057",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Lore/Creation Myth.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Creation Myth"
+            }
+          }
+        ],
+        "currentTab": 1
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "3019a67c256d9fa1",
+    "type": "split",
+    "children": [
+      {
+        "id": "d2f07a3d416abb01",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "4fe563e5d699eaa1",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "8708088685520cdf",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "tag:#ingredient",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "97bdd5a3c0d47102",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "aa391682fb034697",
+    "type": "split",
+    "children": [
+      {
+        "id": "7f1ba8ef1d289600",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "8d12f36912ad3f44",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "Welcome.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks for Welcome"
+            }
+          },
+          {
+            "id": "e5b7cf2b4cbce587",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "Welcome.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links from Welcome"
+            }
+          },
+          {
+            "id": "aa4993571b39877a",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "99030a97569f8f47",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "All properties"
+            }
+          },
+          {
+            "id": "d5ed9deb708e522c",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "Welcome.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline of Welcome"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false,
+      "bases:Create new base": false
+    }
+  },
+  "active": "fa80216b820bf057",
+  "lastOpenFiles": [
+    "Lore/Ancient society.md",
+    "Lore/Creation Myth.md",
+    "Lore/Types of sandwiches--Endings.md",
+    "Tools/Oven.md",
+    "Ingredients/Oak tree.md",
+    "Ingredients/Acorn.md",
+    "Ingredients/Ingredients Base.base",
+    "Ingredients/Flour.md",
+    "Ingredients/Egg.md",
+    "Ingredients/Cat.md",
+    "Ingredients/Bread Loaf.md",
+    "Ingredients/Bread Dough.md",
+    "Tools",
+    "Ingredients/Avocado.md",
+    "Ingredients/Oil.md",
+    "Ingredients/Grindstone.md",
+    "Ingredients/Roc.md",
+    "Pasted image 20260303211535.png",
+    "Ingredients/Roc's Egg.md",
+    "Ingredients/Wheat.md",
+    "Ingredients/Yeast.md",
+    "Ingredients/Water.md",
+    "Lore",
+    "Ingredients",
+    "OIP-2635447071.jpg",
+    "OIP-1675084406.jpg",
+    "Welcome.md"
+  ]
+}

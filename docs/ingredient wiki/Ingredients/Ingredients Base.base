@@ -1,0 +1,10 @@
+views:
+  - type: table
+    name: Table
+    filters:
+      and:
+        - file.inFolder("Ingredients")
+    order:
+      - file.basename
+      - file.links
+      - file.backlinks
